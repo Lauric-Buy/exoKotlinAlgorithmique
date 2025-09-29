@@ -17,6 +17,11 @@ import _10_Demos_et_tests.testerEnLot
  */
 fun firstMax(list: List<Int>): List<Int> {
     var iMax = 0
+    for (i in 0..list.lastIndex){
+        if (list[i] > list[iMax]){
+            iMax = i
+        }
+    }
     // A COMPLETER ICI
     return  listOf(list[iMax], iMax)
 }

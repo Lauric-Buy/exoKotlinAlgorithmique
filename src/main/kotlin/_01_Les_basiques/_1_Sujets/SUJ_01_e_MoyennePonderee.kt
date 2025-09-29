@@ -18,6 +18,14 @@ import _10_Demos_et_tests.testerEnLot
  */
 fun moyennePonderee(listeCoefVal: List<List<Number>>): Double {
     var moyenne = 0.0
+    var sommeCoef=0.0
+    for (ligne in listeCoefVal){
+        var note = ligne[1].toInt()
+        var coef = ligne[0].toInt()
+        sommeCoef += coef
+        moyenne += note * coef
+    }
+    moyenne =moyenne/sommeCoef
     // A COMPLETER ICI
     return moyenne
 }

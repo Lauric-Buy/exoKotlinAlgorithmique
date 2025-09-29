@@ -19,8 +19,15 @@ import _10_Demos_et_tests.testerEnLot
  */
 
 fun findFirstValue(value: Number, list: List<Number>): Int {
+    var indice = -1
+    for (i in 0..list.lastIndex){
+        if (list[i] == value.toInt() ){
+            indice = i
+            return indice
+        }
+    }
     // A COMPLETER ICI
-    return -1
+    return indice
 }
 
 

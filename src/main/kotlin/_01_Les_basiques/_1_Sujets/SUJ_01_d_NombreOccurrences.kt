@@ -18,6 +18,11 @@ import _10_Demos_et_tests.testerEnLot
  */
 fun nombreOccurrences(target: Int, list: List<Int>): Int {
     var count = 0
+    for ( (index, valeur) in list.withIndex() ){
+        if (valeur == target ){
+            count += 1
+        }
+    }
     // A COMPLETER ICI
     return count
 }
